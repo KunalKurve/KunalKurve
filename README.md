@@ -40,8 +40,8 @@ Interested in building with AI agents and agentic workflows, bringing software e
 
 ### GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=KunalKurve&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=KunalKurve&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=KunalKurve&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![GitHub followers](https://img.shields.io/github/followers/KunalKurve?label=GitHub%20followers&style=for-the-badge&logo=github&logoColor=white&color=181717)](https://github.com/KunalKurve)
+
+View my [GitHub contributions and activity](https://github.com/KunalKurve?tab=overview) or [browse my repositories](https://github.com/KunalKurve?tab=repositories) for live profile stats. These native GitHub pages keep activity and contribution details available without relying on third-party stats cards.
 
 <!-- KunalKurve/KunalKurve is a special repository because this README appears on the GitHub profile. -->
